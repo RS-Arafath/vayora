@@ -7,12 +7,12 @@ import {
   FiUsers,
 } from "react-icons/fi";
 
-const searchFields = [
-  { icon: FiMapPin, title: "Location", hint: "Where do you want to go?" },
-  { icon: FiCalendar, title: "Date & Duration", hint: "Choose your travel dates" },
-  { icon: FiDollarSign, title: "Your Budget", hint: "Select your price range" },
-  { icon: FiUsers, title: "Travelers", hint: "Number of guests" },
-];
+// const searchFields = [
+//   { icon: FiMapPin, title: "Location", hint: "Where do you want to go?" },
+//   { icon: FiCalendar, title: "Date & Duration", hint: "Choose your travel dates" },
+//   { icon: FiDollarSign, title: "Your Budget", hint: "Select your price range" },
+//   { icon: FiUsers, title: "Travelers", hint: "Number of guests" },
+// ];
 
 const Banner = () => {
   return (
