@@ -1,11 +1,11 @@
 import { Separator } from "@heroui/react";
-import {
-  FiArrowUpRight,
-  FiMapPin,
-  FiCalendar,
-  FiDollarSign,
-  FiUsers,
-} from "react-icons/fi";
+// import {
+//   FiArrowUpRight,
+//   FiMapPin,
+//   FiCalendar,
+//   FiDollarSign,
+//   FiUsers,
+// } from "react-icons/fi";
 
 // const searchFields = [
 //   { icon: FiMapPin, title: "Location", hint: "Where do you want to go?" },
